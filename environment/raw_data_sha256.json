@@ -1,0 +1,87 @@
+{
+  "primary/ISPY2_Imaging_Cohort_1_Clinical_Data.xlsx": {
+    "bytes": 58200,
+    "sha256": "c016962d2d1e23686746ad3e74a58caeb2d1362f6393fd6209c10723f87c3a53",
+    "role": "primary"
+  },
+  "primary/ISPY2_Multi_feature_MRI_NACT_Data.xlsx": {
+    "bytes": 132946,
+    "sha256": "f714c7784b1e57daa74d7cfb20db71cd432b4e4596b9b4eacdd5a76b7f8a58dc",
+    "role": "primary"
+  },
+  "primary/ACRIN6698_Ancillary_Patient_Info.xlsx": {
+    "bytes": 70895,
+    "sha256": "48e23e6eb111d03ca9c6171ab8ac4f4a39df2ca44e381a250312ec1b5e105f9f",
+    "role": "primary"
+  },
+  "validation/Duke_Clinical_and_Other_Features.xlsx": {
+    "bytes": 595608,
+    "sha256": "8ef0945c9f7513acd2d9c6e8866d98f2234dd78443110d9496c24a82dbbc7e6f",
+    "role": "validation"
+  },
+  "validation/Duke_Imaging_Features.xlsx": {
+    "bytes": 6748361,
+    "sha256": "371e7aec937ccf7cff01bc3c66063ce22d9699d3d3f8c6ac0dcee6728826682d",
+    "role": "validation"
+  },
+  "validation/ISPY1_All_Patient_Clinical_and_Outcome_Data.xlsx": {
+    "bytes": 49940,
+    "sha256": "ebf524908c8b945670f7a1551f5943baa69ed1fc87a0ebe6388981422bea8318",
+    "role": "validation"
+  },
+  "validation/NACT_Pilot_SharedClinicalAndRFS.xls": {
+    "bytes": 105472,
+    "sha256": "f77873d8ed712a265b0032040550ee9d3ee3258b1efb946bbbebe10398ada6dc",
+    "role": "validation"
+  },
+  "primary/nbia_ispy2_patients.json": {
+    "bytes": 166905,
+    "sha256": "5818c88a79a3e7725ff5cb2211160011ce17ae06ca791d4a622ce8b29726106a",
+    "role": "primary"
+  },
+  "primary/nbia_ispy2_series_manifest.json.gz": {
+    "bytes": 2498608,
+    "sha256": "07ea77c75cff0b66d9eb4da61c7f5aadf2ea1fadacb490d7ed064c314e086666",
+    "role": "primary"
+  },
+  "primary/nbia_acrin_6698_patients.json": {
+    "bytes": 96827,
+    "sha256": "53e0872b31d2432683f099cd6ad83d2c1b75dd28a866e6b48f63b5b1d01d849b",
+    "role": "primary"
+  },
+  "primary/nbia_acrin_6698_series_manifest.json.gz": {
+    "bytes": 1163293,
+    "sha256": "fa39108a70c68c3e3cdeddc8b6d7ea6550939bf9ce979d21ae726044d6d9c658",
+    "role": "primary"
+  },
+  "validation/nbia_duke_breast_cancer_mri_patients.json": {
+    "bytes": 220981,
+    "sha256": "ff0f1f2feb090cfdaed94cf2f31b7f96b3af5bc086e54708a28e72d707b35870",
+    "role": "validation"
+  },
+  "validation/nbia_duke_breast_cancer_mri_series_manifest.json.gz": {
+    "bytes": 256520,
+    "sha256": "102174b56c6a5b42810cbba08550f34a85ac43c56f9058182a5cd1d296b8dbbb",
+    "role": "validation"
+  },
+  "validation/nbia_ispy1_patients.json": {
+    "bytes": 48402,
+    "sha256": "55c205c67f8a10f287a48db58f4188ad1502e762df915c4a52dc6c0e4f596e64",
+    "role": "validation"
+  },
+  "validation/nbia_ispy1_series_manifest.json.gz": {
+    "bytes": 448927,
+    "sha256": "dafe2be16ce8d629894caa61d37dca8b15fc44a7e7cd72024a9e0c8c17db12ad",
+    "role": "validation"
+  },
+  "validation/nbia_breast_mri_nact_pilot_patients.json": {
+    "bytes": 15810,
+    "sha256": "a3eeaa0bdb65056f748e776909de838ab082312a1ca7813c01e349f689b60953",
+    "role": "validation"
+  },
+  "validation/nbia_breast_mri_nact_pilot_series_manifest.json.gz": {
+    "bytes": 114747,
+    "sha256": "0977fd662144aecf3d1aace21c41cee7090fe300ef975126a018324d0cfb05a5",
+    "role": "validation"
+  }
+}

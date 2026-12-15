@@ -1,0 +1,7 @@
+Cohort,NBIA_N,Clinical_N,NACT_pCR_Eval,pCR_Events,Overlap_With_Others,Role
+I-SPY2 (NBIA ISPY2),719,719,719,235,0,Discovery (part of 985 Cohort 1)
+ACRIN-6698 (Cohort-1 subset),385,266,266,82,0,Discovery (266 in Cohort 1; 119 non-Cohort-1 excluded)
+I-SPY2 + ACRIN-6698 Deduplicated,985,985,985,317,0,Primary Discovery & Longitudinal (n=384 4-visit; n=549 LD_T0)
+Duke-Breast-Cancer-MRI,922,922,281,76,0,External Validation 1 (N=922 ComBat & RFS; n=281 NACT pCR)
+I-SPY1 (ACRIN 6657),222,221,215,58,0,External Validation 2 (Temporal Longitudinal LD T0-T3 + RCB + RFS)
+Breast-MRI-NACT-Pilot (UCSF),64,64,62,6,0,External Validation 3 (Historical Longitudinal FTV+LD + DFS)
